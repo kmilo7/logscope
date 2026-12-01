@@ -1,0 +1,57 @@
+Mar 10 02:10:03 srv-demo01 sshd[1700]: Failed password for root from 203.0.113.5 port 50000 ssh2
+Mar 10 02:10:12 srv-demo01 sshd[1701]: Invalid user admin from 203.0.113.5 port 50001
+Mar 10 02:10:12 srv-demo01 sshd[1701]: Failed password for invalid user admin from 203.0.113.5 port 50001 ssh2
+Mar 10 02:10:21 srv-demo01 sshd[1702]: Invalid user ubuntu from 203.0.113.5 port 50002
+Mar 10 02:10:21 srv-demo01 sshd[1702]: Failed password for invalid user ubuntu from 203.0.113.5 port 50002 ssh2
+Mar 10 02:10:30 srv-demo01 sshd[1703]: Invalid user test from 203.0.113.5 port 50003
+Mar 10 02:10:30 srv-demo01 sshd[1703]: Failed password for invalid user test from 203.0.113.5 port 50003 ssh2
+Mar 10 02:10:39 srv-demo01 sshd[1704]: Invalid user oracle from 203.0.113.5 port 50004
+Mar 10 02:10:39 srv-demo01 sshd[1704]: Failed password for invalid user oracle from 203.0.113.5 port 50004 ssh2
+Mar 10 02:10:48 srv-demo01 sshd[1705]: Invalid user postgres from 203.0.113.5 port 50005
+Mar 10 02:10:48 srv-demo01 sshd[1705]: Failed password for invalid user postgres from 203.0.113.5 port 50005 ssh2
+Mar 10 02:11:03 srv-demo01 sshd[1706]: Invalid user pi from 203.0.113.5 port 50006
+Mar 10 02:11:03 srv-demo01 sshd[1706]: Failed password for invalid user pi from 203.0.113.5 port 50006 ssh2
+Mar 10 02:11:12 srv-demo01 sshd[1707]: Invalid user user from 203.0.113.5 port 50007
+Mar 10 02:11:12 srv-demo01 sshd[1707]: Failed password for invalid user user from 203.0.113.5 port 50007 ssh2
+Mar 10 02:11:21 srv-demo01 sshd[1708]: Failed password for root from 203.0.113.5 port 50008 ssh2
+Mar 10 02:11:30 srv-demo01 sshd[1709]: Invalid user admin from 203.0.113.5 port 50009
+Mar 10 02:11:30 srv-demo01 sshd[1709]: Failed password for invalid user admin from 203.0.113.5 port 50009 ssh2
+Mar 10 02:11:39 srv-demo01 sshd[1710]: Invalid user ubuntu from 203.0.113.5 port 50010
+Mar 10 02:11:39 srv-demo01 sshd[1710]: Failed password for invalid user ubuntu from 203.0.113.5 port 50010 ssh2
+Mar 10 02:11:48 srv-demo01 sshd[1711]: Invalid user test from 203.0.113.5 port 50011
+Mar 10 02:11:48 srv-demo01 sshd[1711]: Failed password for invalid user test from 203.0.113.5 port 50011 ssh2
+Mar 10 02:12:03 srv-demo01 sshd[1712]: Invalid user oracle from 203.0.113.5 port 50012
+Mar 10 02:12:03 srv-demo01 sshd[1712]: Failed password for invalid user oracle from 203.0.113.5 port 50012 ssh2
+Mar 10 02:12:12 srv-demo01 sshd[1713]: Invalid user postgres from 203.0.113.5 port 50013
+Mar 10 02:12:12 srv-demo01 sshd[1713]: Failed password for invalid user postgres from 203.0.113.5 port 50013 ssh2
+Mar 10 02:12:21 srv-demo01 sshd[1714]: Invalid user pi from 203.0.113.5 port 50014
+Mar 10 02:12:21 srv-demo01 sshd[1714]: Failed password for invalid user pi from 203.0.113.5 port 50014 ssh2
+Mar 10 02:12:30 srv-demo01 sshd[1715]: Invalid user user from 203.0.113.5 port 50015
+Mar 10 02:12:30 srv-demo01 sshd[1715]: Failed password for invalid user user from 203.0.113.5 port 50015 ssh2
+Mar 10 02:12:39 srv-demo01 sshd[1716]: Failed password for root from 203.0.113.5 port 50016 ssh2
+Mar 10 02:12:48 srv-demo01 sshd[1717]: Invalid user admin from 203.0.113.5 port 50017
+Mar 10 02:12:48 srv-demo01 sshd[1717]: Failed password for invalid user admin from 203.0.113.5 port 50017 ssh2
+Mar 10 02:13:03 srv-demo01 sshd[1718]: Invalid user ubuntu from 203.0.113.5 port 50018
+Mar 10 02:13:03 srv-demo01 sshd[1718]: Failed password for invalid user ubuntu from 203.0.113.5 port 50018 ssh2
+Mar 10 02:13:12 srv-demo01 sshd[1719]: Invalid user test from 203.0.113.5 port 50019
+Mar 10 02:13:12 srv-demo01 sshd[1719]: Failed password for invalid user test from 203.0.113.5 port 50019 ssh2
+Mar 10 02:13:21 srv-demo01 sshd[1720]: Invalid user oracle from 203.0.113.5 port 50020
+Mar 10 02:13:21 srv-demo01 sshd[1720]: Failed password for invalid user oracle from 203.0.113.5 port 50020 ssh2
+Mar 10 02:13:30 srv-demo01 sshd[1721]: Invalid user postgres from 203.0.113.5 port 50021
+Mar 10 02:13:30 srv-demo01 sshd[1721]: Failed password for invalid user postgres from 203.0.113.5 port 50021 ssh2
+Mar 10 02:13:39 srv-demo01 sshd[1722]: Invalid user pi from 203.0.113.5 port 50022
+Mar 10 02:13:39 srv-demo01 sshd[1722]: Failed password for invalid user pi from 203.0.113.5 port 50022 ssh2
+Mar 10 02:13:48 srv-demo01 sshd[1723]: Invalid user user from 203.0.113.5 port 50023
+Mar 10 02:13:48 srv-demo01 sshd[1723]: Failed password for invalid user user from 203.0.113.5 port 50023 ssh2
+Mar 10 02:14:50 srv-demo01 sshd[1730]: error: maximum authentication attempts exceeded for root from 203.0.113.5 port 50030 ssh2 [preauth]
+Mar 10 03:20:14 srv-demo01 sshd[1800]: Failed password for root from 198.51.100.77 port 44121 ssh2
+Mar 10 04:51:40 srv-demo01 sshd[1800]: Failed password for root from 198.51.100.77 port 44121 ssh2
+Mar 10 06:12:09 srv-demo01 sshd[1800]: Failed password for root from 198.51.100.77 port 44121 ssh2
+Mar 10 08:02:11 srv-demo01 sshd[1501]: Accepted publickey for admin from 192.0.2.10 port 51122 ssh2: RSA SHA256:EXAMPLEKEY1
+Mar 10 08:02:11 srv-demo01 sshd[1501]: pam_unix(sshd:session): session opened for user admin(uid=1000) by (uid=0)
+Mar 10 08:45:30 srv-demo01 sudo[1544]: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart apache2
+Mar 10 09:05:00 srv-demo01 sshd[1580]: Failed password for maria from 192.0.2.11 port 40101 ssh2
+Mar 10 09:05:07 srv-demo01 sshd[1580]: Accepted password for maria from 192.0.2.11 port 40101 ssh2
+Mar 10 10:15:02 srv-demo01 sshd[1602]: Accepted password for maria from 192.0.2.11 port 40233 ssh2
+Mar 10 11:02:33 srv-demo01 sudo[1900]: pam_unix(sudo:auth): authentication failure; logname=maria uid=1001 euid=0 tty=/dev/pts/1 ruser=maria rhost=  user=maria
+Mar 10 11:02:40 srv-demo01 sudo[1900]: maria : 1 incorrect password attempt ; TTY=pts/1 ; PWD=/home/maria ; USER=root ; COMMAND=/bin/cat /etc/shadow

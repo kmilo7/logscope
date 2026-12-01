@@ -1,0 +1,14 @@
+[Tue Mar 10 09:05:12.100000 2026] [core:info] [client 192.0.2.11] File does not exist: /var/www/html/old-catalog.html
+[Tue Mar 10 09:20:01.107321 2026] [authz_core:error] [client 198.51.100.23] AH01630: client denied by server configuration: /var/www/html/uploads/private/
+[Tue Mar 10 09:20:15.114642 2026] [authz_core:error] [client 198.51.100.23] AH01630: client denied by server configuration: /var/www/html/uploads/private/
+[Tue Mar 10 09:20:44.121963 2026] [authz_core:error] [client 198.51.100.23] AH01630: client denied by server configuration: /var/www/html/uploads/private/
+[Tue Mar 10 09:41:58.129284 2026] [php:warn] [pid 2210] PHP Warning:  mysqli_connect(): (HY000/2002): Connection timed out in /var/www/html/includes/db.php on line 14
+[Tue Mar 10 09:42:10.136605 2026] [php:error] [client 192.0.2.10] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection timed out in /var/www/html/includes/db.php:14
+[Tue Mar 10 09:43:05.143926 2026] [php:error] [client 198.51.100.77] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection timed out in /var/www/html/includes/db.php:14
+[Tue Mar 10 09:44:20.151247 2026] [php:error] [client 192.0.2.11] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection timed out in /var/www/html/includes/db.php:14
+[Tue Mar 10 09:46:37.158568 2026] [php:error] [client 192.0.2.45] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection timed out in /var/www/html/includes/db.php:14
+[Tue Mar 10 09:47:30.165889 2026] [mpm_prefork:notice] [pid 1180] AH00163: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Tue Mar 10 09:49:58.173210 2026] [proxy:error] [pid 2305] AH00898: Error reading from remote server returned by /api/orders
+[Tue Mar 10 09:50:03.180531 2026] [proxy_http:error] [pid 2305] AH01114: HTTP: failed to make connection to backend: 127.0.0.1:8080
+[Tue Mar 10 09:50:19.187852 2026] [proxy_http:error] [pid 2306] AH01114: HTTP: failed to make connection to backend: 127.0.0.1:8080
+[Tue Mar 10 09:50:40.195173 2026] [proxy_http:error] [pid 2307] AH01114: HTTP: failed to make connection to backend: 127.0.0.1:8080
